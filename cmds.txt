@@ -1,1 +1,19 @@
 git init -> initializes the current project directory with .git folder to manage git operations
+git status -> it shows the current status of the git 
+git add -> stages the untracked or changed/modified files
+git log -> shows all the commits till now
+git log --oneline --graph --all
+git checkout <commit-add> -> lets you move through the previous commit or stages of project
+git switch <branch-name> -> switches - same 
+git remote add origin <repo_link> 
+git remote -v
+git branch -M <new_name>
+git push -u origin main
+git push
+git pull 
+git fetch
+git branch
+git branch <name>
+git merge <name>
+
+ 
