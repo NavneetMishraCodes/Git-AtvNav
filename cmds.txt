@@ -1,0 +1,1 @@
+git init -> initializes the current project directory with .git folder to manage git operations
