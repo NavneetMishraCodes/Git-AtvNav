@@ -4,6 +4,6 @@ using namespace std;
 int main () {
     int a; 
     cin >> a;
-    cout << "You are fucker X" << a << '\n';
+    cout << "You are nukili chuchi fucker X" << a << '\n';
     return 0; 
 }
