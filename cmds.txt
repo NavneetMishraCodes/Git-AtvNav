@@ -16,4 +16,7 @@ git branch
 git branch <name>
 git merge <name>
 
+.gitignore
+README.md
+
  
